@@ -1,0 +1,10 @@
+{
+  "domain": "SMART",
+  "name": "log SMART data",
+  "documentation": "https://github.com/pavelmvl/SMART/docs",
+  "codeowners": ["@pavelmvl"],
+  "dependencies": [],
+  "iot_class": "local_polling",
+  "requirements": ["asyncio", "dbus_next"],
+  "version":"0.0.1"
+}
